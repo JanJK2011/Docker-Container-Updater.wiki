@@ -14,5 +14,6 @@
 
 # ToDo
 
+- Add some Ideas to this project for pre- and post-scripts - just for inspiration
 - Bugfix: Catch `tput` error when no console is detected.
 <img width="840" alt="Bildschirmfoto 2024-06-01 um 19 02 31" src="https://github.com/jansppenrade2/Docker-Container-Updater/assets/24387238/25457c9c-3d60-49f8-890b-345a29e40f1c">
