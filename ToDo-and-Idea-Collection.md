@@ -1,4 +1,4 @@
-### Ideas
+# Ideas
 
 - Feature, Notification: Add a small test script (separate from the main script) to test the sending of notifications.
 - Feature, Mail: If the relay host variable is not empty, check the server's reachability via ping and also check the port (log only! Still attempt to send the email).
@@ -11,5 +11,8 @@
   - `dcu --run` (calls the main script)
   - `dcu` (returns the parameter list)
   - `dcu --help` (returns the parameter list)
+
+# ToDo
+
 - Bugfix: Catch `tput` error when no console is detected.
 <img width="840" alt="Bildschirmfoto 2024-06-01 um 19 02 31" src="https://github.com/jansppenrade2/Docker-Container-Updater/assets/24387238/25457c9c-3d60-49f8-890b-345a29e40f1c">
