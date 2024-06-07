@@ -8,7 +8,6 @@
 - Feature: Optimize script calls (only container version):
   - `dcu --test-notification` (calls sub-script `dcu_test-notification.sh`)
   - `dcu --dryrun` (calls sub-script `dcu_dryrun.sh`, temporarily changes the config `[general] test_mode`, calls the main script, and then resets `[general] test_mode` to the original state)
-  - `dcu --run` (calls the main script)
   - `dcu` (returns the parameter list)
   - `dcu --help` (returns the parameter list)
 
